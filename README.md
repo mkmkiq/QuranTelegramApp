@@ -166,9 +166,9 @@ pnpm db:push          # دفع التغييرات إلى قاعدة البيان
 ## التواصل
 
 للأسئلة والاقتراحات:
-- 📧 البريد الإلكتروني: [your-email@example.com]
-- 💬 تليجرام: [@your-telegram]
-- 🐙 GitHub: [your-github]
+- 📧 البريد الإلكتروني: 8pw@mail.com
+  - 💬 تليجرام: [@irrqe]
+
 
 ---
 
